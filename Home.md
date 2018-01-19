@@ -15,6 +15,8 @@ Welcome to the TEST wiki!
 3. c
 ## h2
 ### h3
+
+![ファファファ](https://github.com/kiriko-shokunin/TEST/blob/master/skkMD1.png)
 * s1
 * s2
 * s3
