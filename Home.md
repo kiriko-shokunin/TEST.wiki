@@ -3,8 +3,8 @@ Welcome to the TEST wiki!
 ***
 ```
 #include <stdio.h>
-int main;
-main(){
+  int main;
+  main(){
 }
 ```
 **huto** normal _italic_
